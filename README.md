@@ -64,7 +64,7 @@
 
 ---
 
-### 📊 [Supervision d'Infrastructure (Zabbix)](https://github.com/Henri-tks)
+### 📊 [Supervision d'Infrastructure (Zabbix)](https://github.com/Henri-tks/Supervision-Zabbix)
 🇫🇷 **Monitoring & MCO** — Surveillance de serveurs Linux/Windows, alertes critiques et dashboards pour le maintien en condition opérationnelle.  
 🇬🇧 **Infrastructure Monitoring** — Linux/Windows server surveillance, critical alerts, and custom dashboards for operational maintenance.  
 `Zabbix` `Linux` `Windows Server`
