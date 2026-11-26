@@ -51,9 +51,9 @@
 ---
 
 ### 🎙️ [Agent Vocal IA & DevOps](https://github.com/Henri-tks/Projet-Agent-Vocal-Infrastructure-VoIP)
-🇫🇷 **Automatisation & Administration de services** — Mise en place d'un standardiste IA autonome. Hébergement et sécurisation sur Docker avec orchestration de flux via n8n (Low-Latency).  
-🇬🇧 **Service Automation & Administration** — Autonomous AI voice assistant. Hosted and secured on Docker with n8n flow orchestration (Low-Latency).  
-`Docker` `API REST` `Webhooks` `Linux` `Twilio` `OpenAI API`
+🇫🇷 **Prototype d'apprentissage** — Webhook VoIP conteneurisé : API FastAPI sous Docker répondant en TwiML. Base d'un futur agent vocal IA.  
+🇬🇧 **Learning prototype** — Containerized VoIP webhook: FastAPI API on Docker returning TwiML responses. Foundation for a future AI voice agent.  
+`Python` `FastAPI` `Docker` `Twilio (TwiML)`
 
 ---
 
